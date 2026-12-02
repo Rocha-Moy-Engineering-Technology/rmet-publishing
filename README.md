@@ -1,6 +1,6 @@
 # rmet-publishing
 
-An Astro 7.2 static site for publishing writing, with email notification of
+An Astro 7.4 static site for publishing writing, with email notification of
 every new piece through a Really Simple Syndication (RSS) to email provider.
 
 ## Routes
