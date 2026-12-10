@@ -80,10 +80,7 @@ Then(
     ).toBeVisible();
     await expect(
       header.locator('a[data-testid="resume-link"]')
-    ).toHaveAttribute(
-      'href',
-      /rocha-moy-engineering-technology\.github\.io\/resume/
-    );
+    ).toHaveAttribute('href', 'https://phrmoy.com');
     await captureRoute(page, 'rmet-bdd-003', '/header');
   }
 );

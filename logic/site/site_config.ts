@@ -14,8 +14,8 @@ export const SITE: SiteConfig = {
   profileLinks: [
     {
       label: 'Resume',
-      handle: 'rocha-moy-engineering-technology.github.io/resume',
-      href: 'https://rocha-moy-engineering-technology.github.io/resume/',
+      handle: 'phrmoy.com',
+      href: 'https://phrmoy.com',
       testId: 'resume-link',
       mark: 'resume',
     },

@@ -20,9 +20,7 @@ describe('site navigation', () => {
   test('RMET-UNIT-011 sends the resume entry off site and keeps contact on site (A6.4)', () => {
     const [resume, contact] = navigationItems();
     expect(resume.external).toBe(true);
-    expect(resume.href).toBe(
-      'https://rocha-moy-engineering-technology.github.io/resume/'
-    );
+    expect(resume.href).toBe('https://phrmoy.com');
     expect(contact.external).toBe(false);
     expect(contact.href).toBe('/contact');
   });
@@ -71,9 +69,7 @@ describe('navigation links', () => {
   });
 
   test('RMET-UNIT-020 never marks an off-site entry as active (A6.4)', () => {
-    const [resume] = navigationLinks(
-      'https://rocha-moy-engineering-technology.github.io/resume/'
-    );
+    const [resume] = navigationLinks('https://phrmoy.com');
     expect(resume.active).toBe(false);
   });
 

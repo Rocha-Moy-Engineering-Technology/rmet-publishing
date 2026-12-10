@@ -19,9 +19,7 @@ describe('site configuration', () => {
     const targets = SITE.profileLinks.map((link) => link.href);
     expect(targets).toContain('https://github.com/phrmoy');
     expect(targets).toContain('https://www.linkedin.com/in/phrmoy/');
-    expect(targets).toContain(
-      'https://rocha-moy-engineering-technology.github.io/resume/'
-    );
+    expect(targets).toContain('https://phrmoy.com');
   });
 
   test('RMET-UNIT-003 gives every profile link a label, handle, and mark (A6.4)', () => {
