@@ -32,7 +32,7 @@ function slugOf(id: string, data: Record<string, unknown>): string {
 }
 
 describe('posts collection loader ids', () => {
-  test('RMET-INTEGRATION-006 keys each entry by its file path so the slug is slugify of the file name', async () => {
+  test('RMET-INTEGRATION-017 keys each entry by its file path so the slug is slugify of the file name (A6.19)', async () => {
     await mkdir(join(base, 'guides'));
     const files: Record<string, unknown> = {
       "don't-panic.md": {},
@@ -63,7 +63,7 @@ describe('posts collection loader ids', () => {
 });
 
 describe('posts collection schema', () => {
-  test('RMET-INTEGRATION-007 rejects a front-matter slug, because the file name is the address', () => {
+  test('RMET-INTEGRATION-018 rejects a front-matter slug, because the file name is the address (A6.19)', () => {
     const result = postsCollection(base).schema.safeParse({
       ...FRONT_MATTER,
       slug: 'elsewhere',
@@ -77,7 +77,7 @@ describe('posts collection schema', () => {
     ]);
   });
 
-  test('RMET-INTEGRATION-008 accepts front matter without a slug', () => {
+  test('RMET-INTEGRATION-019 accepts front matter without a slug (A6.19)', () => {
     const result = postsCollection(base).schema.safeParse(FRONT_MATTER);
     expect(result.success).toBe(true);
     expect(result.data).not.toHaveProperty('slug');

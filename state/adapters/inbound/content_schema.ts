@@ -1,6 +1,6 @@
 import { z } from 'astro/zod';
 
-/** The front matter every piece must carry; `content.config.ts` applies it. */
+/** The front matter every piece must carry; `posts_collection.ts` extends it and `content.config.ts` applies it. */
 export const postSchema = z.object({
   title: z.string(),
   description: z.string(),

@@ -25,7 +25,7 @@ describe('slugify', () => {
     expect(slugify('***')).toBe('');
   });
 
-  test('RMET-UNIT-035 runs on the Unicode version the slug rule is pinned to', () => {
+  test('RMET-UNIT-035 runs on the Unicode version the slug rule is pinned to (A6.19)', () => {
     expect(process.versions.unicode).toBe(SLUG_UNICODE_VERSION);
   });
 });

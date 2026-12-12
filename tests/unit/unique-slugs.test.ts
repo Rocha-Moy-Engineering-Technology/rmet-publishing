@@ -3,11 +3,11 @@ import { describe, expect, test } from 'vitest';
 import { assertUniqueSlugs } from '../../logic/posts/unique_slugs';
 
 describe('one content file per slug', () => {
-  test('RMET-UNIT-230 accepts an empty collection', () => {
+  test('RMET-UNIT-230 accepts an empty collection (A6.19)', () => {
     expect(() => assertUniqueSlugs([])).not.toThrow();
   });
 
-  test('RMET-UNIT-231 accepts files whose slugs all differ', () => {
+  test('RMET-UNIT-231 accepts files whose slugs all differ (A6.19)', () => {
     expect(() =>
       assertUniqueSlugs([
         { id: 'first.md', slug: 'first' },
@@ -16,7 +16,7 @@ describe('one content file per slug', () => {
     ).not.toThrow();
   });
 
-  test('RMET-UNIT-232 refuses two files that share a slug, naming both in order', () => {
+  test('RMET-UNIT-232 refuses two files that share a slug, naming both in order (A6.19)', () => {
     expect(() =>
       assertUniqueSlugs([
         { id: 'twin.mdx', slug: 'twin' },
@@ -28,7 +28,7 @@ describe('one content file per slug', () => {
     );
   });
 
-  test('RMET-UNIT-233 refuses files in different folders that share a slug', () => {
+  test('RMET-UNIT-233 refuses files in different folders that share a slug (A6.19)', () => {
     expect(() =>
       assertUniqueSlugs([
         { id: 'a/notes.md', slug: 'notes' },
